@@ -1,0 +1,22 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.exe
+*.out
+*.test
+*.map
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Debug
+*.dSYM/
+gdb.log
